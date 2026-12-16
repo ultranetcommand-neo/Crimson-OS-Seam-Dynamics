@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-4167-201X"
 version: "1.0.0"
 date-released: "2026-12-16"
+repository-code: "https://github.com/ultranetcommand-neo/Crimson-OS-Seam-Dynamics"
 license:
   - Apache-2.0
   - CC-BY-4.0
@@ -32,3 +33,5 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-4167-201X"
   year: 2026
   version: "1.0.0"
+  doi: "10.5281/zenodo.25296364"
+  url: "https://doi.org/10.5281/zenodo.25296364"

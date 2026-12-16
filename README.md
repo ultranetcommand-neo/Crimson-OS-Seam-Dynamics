@@ -2,7 +2,7 @@
 
 **Crimson OS · [Matthew Scott Gibson](https://orcid.org/0009-0001-4167-201X) · Preprint and research software v1.0.0 · 16 December 2026**
 
-[Read the paper](manuscript/Seam_Power_and_Parity.pdf) · [Edit the manuscript](manuscript/paper.typ) · [Inspect the Logos comparison](context/LOGOS.md) · [Read the correction](context/REPORT_corrected.md)
+[Zenodo DOI 10.5281/zenodo.25296364](https://doi.org/10.5281/zenodo.25296364) · [Read the paper](manuscript/Seam_Power_and_Parity.pdf) · [Edit the manuscript](manuscript/paper.typ) · [Inspect the Logos comparison](context/LOGOS.md) · [Read the correction](context/REPORT_corrected.md)
 
 At a particular frequency two strands of a driven cylinder appear to lose almost five times as much energy per strand as their neighbors. Where is that energy coming from?
 
@@ -68,7 +68,7 @@ The regular plots come from `figures.py`. The comparison with 14-strand simulati
 
 OpenAI Codex assisted with the analysis, implementation, figures and writing. The implementations share modeling assumptions. This preprint has not undergone peer review or external replication.
 
-**Suggested citation**  Gibson, Matthew Scott (2026). *Power flow and parity in staggered harmonic cylinders*. Crimson OS, version 1.0.0. [Citation metadata](CITATION.cff).
+**Suggested citation**  Gibson, Matthew Scott (2026). *Power flow and parity in staggered harmonic cylinders*. Crimson OS, version 1.0.0. [https://doi.org/10.5281/zenodo.25296364](https://doi.org/10.5281/zenodo.25296364) · [Citation metadata](CITATION.cff).
 
 **Licenses**  The [Apache License 2.0](LICENSE) covers original code. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the paper, figures, original data and written documentation. See [third-party attribution and file scope](NOTICE.md) and [release notes](CHANGELOG.md).
 
