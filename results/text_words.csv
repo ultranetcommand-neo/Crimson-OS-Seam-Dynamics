@@ -1,0 +1,73 @@
+reference,spelling,position,token,letters_omit_subscript,letters_count_subscript,value_omit_subscript,value_count_subscript
+Genesis 1:1,Hebrew,1,בְּרֵאשִׁית,בראשית,בראשית,913,913
+Genesis 1:1,Hebrew,2,בָּרָא,ברא,ברא,203,203
+Genesis 1:1,Hebrew,3,אֱלֹהִים,אלהים,אלהים,86,86
+Genesis 1:1,Hebrew,4,אֵת,את,את,401,401
+Genesis 1:1,Hebrew,5,הַשָּׁמַיִם,השמים,השמים,395,395
+Genesis 1:1,Hebrew,6,וְאֵת,ואת,ואת,407,407
+Genesis 1:1,Hebrew,7,הָאָרֶץ,הארץ,הארץ,296,296
+John 1:1,Greek,1,Ἐν,εν,εν,55,55
+John 1:1,Greek,2,ἀρχῇ,αρχη,αρχηι,709,719
+John 1:1,Greek,3,ἦν,ην,ην,58,58
+John 1:1,Greek,4,ὁ,ο,ο,70,70
+John 1:1,Greek,5,"λόγος,",λογος,λογος,373,373
+John 1:1,Greek,6,καὶ,και,και,31,31
+John 1:1,Greek,7,ὁ,ο,ο,70,70
+John 1:1,Greek,8,λόγος,λογος,λογος,373,373
+John 1:1,Greek,9,ἦν,ην,ην,58,58
+John 1:1,Greek,10,πρὸς,προς,προς,450,450
+John 1:1,Greek,11,τὸν,τον,τον,420,420
+John 1:1,Greek,12,"θεόν,",θεον,θεον,134,134
+John 1:1,Greek,13,καὶ,και,και,31,31
+John 1:1,Greek,14,θεὸς,θεος,θεος,284,284
+John 1:1,Greek,15,ἦν,ην,ην,58,58
+John 1:1,Greek,16,ὁ,ο,ο,70,70
+John 1:1,Greek,17,λόγος.,λογος,λογος,373,373
+Colossians 1:17,SBLGNT,1,καὶ,και,και,31,31
+Colossians 1:17,SBLGNT,2,αὐτός,αυτος,αυτος,971,971
+Colossians 1:17,SBLGNT,3,ἐστιν,εστιν,εστιν,565,565
+Colossians 1:17,SBLGNT,4,πρὸ,προ,προ,250,250
+Colossians 1:17,SBLGNT,5,πάντων,παντων,παντων,1281,1281
+Colossians 1:17,SBLGNT,6,καὶ,και,και,31,31
+Colossians 1:17,SBLGNT,7,τὰ,τα,τα,301,301
+Colossians 1:17,SBLGNT,8,πάντα,παντα,παντα,432,432
+Colossians 1:17,SBLGNT,9,ἐν,εν,εν,55,55
+Colossians 1:17,SBLGNT,10,αὐτῷ,αυτω,αυτωι,1501,1511
+Colossians 1:17,SBLGNT,11,"συνέστηκεν,",συνεστηκεν,συνεστηκεν,1238,1238
+Colossians 1:17,omit nu on ἐστιν,1,καὶ,και,και,31,31
+Colossians 1:17,omit nu on ἐστιν,2,αὐτός,αυτος,αυτος,971,971
+Colossians 1:17,omit nu on ἐστιν,3,ἐστι,εστι,εστι,515,515
+Colossians 1:17,omit nu on ἐστιν,4,πρὸ,προ,προ,250,250
+Colossians 1:17,omit nu on ἐστιν,5,πάντων,παντων,παντων,1281,1281
+Colossians 1:17,omit nu on ἐστιν,6,καὶ,και,και,31,31
+Colossians 1:17,omit nu on ἐστιν,7,τὰ,τα,τα,301,301
+Colossians 1:17,omit nu on ἐστιν,8,πάντα,παντα,παντα,432,432
+Colossians 1:17,omit nu on ἐστιν,9,ἐν,εν,εν,55,55
+Colossians 1:17,omit nu on ἐστιν,10,αὐτῷ,αυτω,αυτωι,1501,1511
+Colossians 1:17,omit nu on ἐστιν,11,"συνέστηκεν,",συνεστηκεν,συνεστηκεν,1238,1238
+Colossians 1:17,omit nu on συνέστηκεν,1,καὶ,και,και,31,31
+Colossians 1:17,omit nu on συνέστηκεν,2,αὐτός,αυτος,αυτος,971,971
+Colossians 1:17,omit nu on συνέστηκεν,3,ἐστιν,εστιν,εστιν,565,565
+Colossians 1:17,omit nu on συνέστηκεν,4,πρὸ,προ,προ,250,250
+Colossians 1:17,omit nu on συνέστηκεν,5,πάντων,παντων,παντων,1281,1281
+Colossians 1:17,omit nu on συνέστηκεν,6,καὶ,και,και,31,31
+Colossians 1:17,omit nu on συνέστηκεν,7,τὰ,τα,τα,301,301
+Colossians 1:17,omit nu on συνέστηκεν,8,πάντα,παντα,παντα,432,432
+Colossians 1:17,omit nu on συνέστηκεν,9,ἐν,εν,εν,55,55
+Colossians 1:17,omit nu on συνέστηκεν,10,αὐτῷ,αυτω,αυτωι,1501,1511
+Colossians 1:17,omit nu on συνέστηκεν,11,"συνέστηκε,",συνεστηκε,συνεστηκε,1188,1188
+Colossians 1:17,shorter quotation,1,καὶ,και,και,31,31
+Colossians 1:17,shorter quotation,2,αὐτός,αυτος,αυτος,971,971
+Colossians 1:17,shorter quotation,3,ἐστι,εστι,εστι,515,515
+Colossians 1:17,shorter quotation,4,πρὸ,προ,προ,250,250
+Colossians 1:17,shorter quotation,5,"πάντων,",παντων,παντων,1281,1281
+Colossians 1:17,shorter quotation,6,καὶ,και,και,31,31
+Colossians 1:17,shorter quotation,7,τὰ,τα,τα,301,301
+Colossians 1:17,shorter quotation,8,πάντα,παντα,παντα,432,432
+Colossians 1:17,shorter quotation,9,ἐν,εν,εν,55,55
+Colossians 1:17,shorter quotation,10,αὐτῷ,αυτω,αυτωι,1501,1511
+Colossians 1:17,shorter quotation,11,συνέστηκε.,συνεστηκε,συνεστηκε,1188,1188
+YHWH,Hebrew,1,יהוה,יהוה,יהוה,26,26
+Elohim,Hebrew,1,אלהים,אלהים,אלהים,86,86
+Echad,Hebrew,1,אחד,אחד,אחד,13,13
+Ahavah,Hebrew,1,אהבה,אהבה,אהבה,13,13

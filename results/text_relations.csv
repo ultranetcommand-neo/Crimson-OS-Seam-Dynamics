@@ -1,0 +1,9 @@
+rule,spelling,genesis,john,sum_GJ,colossians,gap,triangular_index_G,triangular_index_GJ,assumed_gap_2P_squared_P,assumed_row_count_Ps_s
+count_subscript,SBLGNT,2701,3627,6328,6666,338,73,112,13,3
+count_subscript,omit nu on ἐστιν,2701,3627,6328,6616,288,73,112,12,
+count_subscript,omit nu on συνέστηκεν,2701,3627,6328,6616,288,73,112,12,
+count_subscript,shorter quotation,2701,3627,6328,6566,238,73,112,,
+omit_subscript,SBLGNT,2701,3617,6318,6656,338,73,,13,
+omit_subscript,omit nu on ἐστιν,2701,3617,6318,6606,288,73,,12,
+omit_subscript,omit nu on συνέστηκεν,2701,3617,6318,6606,288,73,,12,
+omit_subscript,shorter quotation,2701,3617,6318,6556,238,73,,,

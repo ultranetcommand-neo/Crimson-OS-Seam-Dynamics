@@ -1,0 +1,6 @@
+* text=auto
+*.csv text eol=lf
+*.py text eol=lf
+*.typ text eol=lf
+*.pdf binary
+*.svg -diff
