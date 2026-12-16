@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Cite the preprint for the findings and the software version for computational reuse."
+title: "Power flow and parity in staggered harmonic cylinders"
+type: software
+authors:
+  - family-names: Gibson
+    given-names: Matthew Scott
+    orcid: "https://orcid.org/0009-0001-4167-201X"
+version: "1.0.0"
+date-released: "2026-12-16"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - harmonic lattices
+  - mechanical networks
+  - energy transport
+  - graph Laplacians
+  - microtubule seams
+  - reproducible research
+abstract: >-
+  Reproducibility software for signed spring currents, coherent forcing,
+  local stiffness moments, helical phase closure and static opening stiffness
+  in scalar harmonic cylinders. Includes derived contact tables from Xue
+  (2025) and a sensitivity comparison of two normalization rules.
+preferred-citation:
+  type: report
+  title: "Power flow and parity in staggered harmonic cylinders"
+  authors:
+    - family-names: Gibson
+      given-names: Matthew Scott
+      orcid: "https://orcid.org/0009-0001-4167-201X"
+  year: 2026
+  version: "1.0.0"

@@ -64,6 +64,20 @@ class DirectChecks(unittest.TestCase):
             self.assertAlmostEqual(cube[i, j].item() - ordinary, expected, places=12)
             self.assertAlmostEqual(invariants.moments(K, i, j)[2, 0], cube[i, j].item())
 
+    def test_open_parity_requires_matched_contacts(self):
+        # At z=2, strand 0 has lost a closing bond, unlike the matched interior pair.
+        k, ids = invariants.stiffness(13, 60, 3, 0.1, 0.25, False)
+        i, j = ids[-1, 2], ids[0, 5]
+
+        def entry(u, v):
+            return np.array([k[u, v], k[u] @ k[v], k[u] @ (k @ k[v])])
+
+        closure = entry(i, j)
+        matched = entry(ids[5, 2], ids[6, 2])
+        edge = entry(ids[0, 2], ids[1, 2])
+        np.testing.assert_allclose(closure - matched, [0, 0, 0.01], atol=1e-13)
+        self.assertAlmostEqual((closure - edge)[1], -0.0625, places=12)
+
     def test_cut_seam_retains_an_indirect_path(self):
         c = lattice.Case(P=7, Z=12, shift=3, seam_factor=0.0, alt=0.2)
         result = cohesion.check(c)

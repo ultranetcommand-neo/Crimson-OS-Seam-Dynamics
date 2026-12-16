@@ -5,11 +5,11 @@
 #let mist = rgb("#edf4f4")
 #let hair = rgb("#bfd0d4")
 #let sans = "DejaVu Sans"
-#set document(title: "Power flow and parity in staggered harmonic cylinders", author: "Matt Gibson | research draft for review", date: datetime(year: 2026, month: 12, day: 16, hour: 12, minute: 0, second: 0))
+#set document(title: "Power flow and parity in staggered harmonic cylinders", author: "Matthew Scott Gibson", date: datetime(year: 2026, month: 12, day: 16, hour: 12, minute: 0, second: 0))
 #set page(paper: "us-letter", margin: (x: .86in, top: .84in, bottom: .8in),
   header: [
     #set text(font: sans, weight: "bold", size: 8.2pt, fill: navy)
-    CRIMSON OS #text(fill: wine)[∙] COMPUTATIONAL MECHANICS #h(1fr) #text(fill: gray)[RESEARCH DRAFT    0.1]
+    CRIMSON OS #text(fill: wine)[∙] COMPUTATIONAL MECHANICS #h(1fr) #text(fill: gray)[PREPRINT   /   v1.0.0]
     #v(-4pt)
     #line(length:100%, stroke:.55pt + hair)
   ],
@@ -50,7 +50,7 @@
 #block(above:0pt,below:10pt)[
   #set par(justify:false,leading:6pt)
   #text(font:sans,weight:"bold",size:25pt)[Power flow and parity in\ staggered harmonic cylinders]]
-#text(font:sans,size:11pt,weight:"bold")[Matt Gibson] #h(8pt) #text(font:sans,size:9.6pt,fill:gray)[Crimson OS   /   Independent research   /   For author review]
+#text(font:sans,size:11pt,weight:"bold")[Matthew Scott Gibson] #h(8pt) #text(font:sans,size:9.6pt,fill:gray)[Crimson OS   /   Independent research   /   #link("https://orcid.org/0009-0001-4167-201X")[ORCID 0009-0001-4167-201X]]
 #v(6pt)
 #sub[Abstract]
 A ring of forces applied to one row of a staggered cylinder produces a striking concentration of damping loss at the closing contact. Does this indicate that the seam absorbs energy from the rest of the lattice? We track cycle-averaged work and spring currents on a scalar network. At the reference frequency, the two seam strands dissipate 4.699 times the per-strand average elsewhere while exporting a net 0.01853 units of power. Moving the mismatch in the drive moves the maximum in all 195 intact-cylinder comparisons. A point force distinguishes the current crossing the seam from motion arriving by the longer route. Separately, alternating axial springs produce an exact odd-shift contrast of $4 g a^2$ in a local third stiffness moment. An exploratory comparison with archived microtubule simulations shows that the ranking of two proxy currents reverses when the normalization changes. These results identify which observations depend on loading, connectivity and parameter choice.
@@ -119,12 +119,12 @@ The reference $omega_C=2.18853041$ minimizes $T$ on the coarse weak, shifted gri
 For the weak shifted case $T=0.02150$ at $omega_C$, versus 0.01104 with the closure removed. At 0.229858 the same weak case has $T=1.143$ while $F=-0.2465$. A negative value means a net flow back across that cut. The total dissipation remains positive. At $omega_C$ the weak shifted $100F$ changes from −0.356% to 0.850% to 1.165% as drag rises from 0.015 to 0.030 to 0.060.
 
 #sub[4.2   Source and receiver exchange]
-The complex response matrix is symmetric under transposition. Point reciprocity follows. Exchanging a point source and an entire receiving strand changes the observable. At 0.74385, launching on row 30 from opposite sides gives ratios of 0.92694 and 0.71548 in the intact case. Reflecting the reverse launch to row $59 - 30 = 29$ restores 0.92694. The apparent directionality therefore provides no evidence of a passive valve.
+The complex response matrix is symmetric under transposition. Point reciprocity follows. Exchanging a point source and an entire receiving strand changes the observable. At 0.74385, launching on row 30 from opposite sides gives ratios of 0.92694 and 0.71548 in the intact case. Reflecting the reverse launch to row $59 - 30 = 29$ restores 0.92694. This comparison supplies no evidence of a passive valve.
 
 #pagebreak()
 #head[05   /   GEOMETRY][Two consequences of staggered closure]
 #sub[5.1   A local stiffness identity]
-Consider equal lateral springs $r=1$, $P>=5$, and an even periodic length $Z>=6$, or open contacts with both endpoints at least two rows from an end. For a bonded pair across the closure and an ordinary lateral pair at the same origin row, let $Delta_j$ be the first entry of $K^j$ minus the second. These entries follow the same physical contacts under relabeling.
+Set $r=1$ and $P>=5$. Use an even periodic length $Z>=6$ or open ends. Compare the bonded pair $(P-1,z),(0,z+s)$ with the ordinary pair $(b-1,z),(b,z)$, where $b=floor(P/2)$. For open ends, both $z$ and $z+s$ must be at least two rows from either end. All four sites then have their full complement of bonds. Let $Delta_j$ be the difference between the corresponding entries of $K^j$, closure first.
 #band[$ Delta_1=Delta_2=0, quad Delta_3=cases(4 g a^2 & "for odd " s, 0 & "for even " s). $]
 *Proof.* Locally $K=c I-W$ with weighted adjacency $W$ and $c=2+2g$. Each bonded off-diagonal entry is $-g$. The endpoints have no common neighbor, so the second entry in the sequence is $-2c g$ for either contact. In the cube, the diagonal and backtracking contributions also agree. Each endpoint has the same incident sum of squared weights, and the traversed lateral edge has the same weight.
 
@@ -136,7 +136,7 @@ This is a contact-resolved spectral moment, $(K^3)_(i j)=sum_n lambda_n^3 v_(i n
 Now impose axial periodicity and homogeneous springs ($a=0$, $r=1$). Let $S$ advance one strand, shifting by $s$ rows on wrapping, and let $A$ advance one row. Then $S^P=A^s$. For a common mode with phases $kappa$ and $q$ this screw condition gives#cite[3]
 $ q=2 pi n/Z, quad kappa=(2 pi m+s q)/P, quad T_P(cos kappa)=cos(s q), $
 $ omega^2=2(1-cos q)+2g(1-cos kappa), $
-where $m,n$ are integers and $T_P$ is a Chebyshev polynomial. For 13 strands and a three-row shift the order is exactly 13. The argument remains mode dependent.
+where $m,n$ are integers and $T_P$ is a Chebyshev polynomial. For 13 strands and a three-row shift the polynomial has degree 13, with a mode-dependent argument. The permutation itself has order $P Z slash gcd(Z,s)$.
 
 *Finite-period restriction.* Put $y=2 cos kappa$, $B_0=2$, $B_1=y$ and $B_(j+1)=y B_j-B_(j-1)$. Then $B_j=2 cos(j kappa)$. Since $P Z kappa$ is a multiple of $2 pi$, $y$ solves the monic integer polynomial $B_(P Z)(y)-2=0$. Any rational root is an integer. Thus $cos kappa=1/3$ would require the impossible rational root $2/3$. This argument addresses a finite periodic phase only.
 
@@ -220,7 +220,9 @@ The parity sweep uses shifts −4 to 4, axial alternations −0.2, 0, 0.1 and 0.
 #sub[Provenance and review status]
 The work grew from Matt Gibson's Crimson OS research on graph models and the Logos invariant.#cite[6] The appendix records a retrospective numerical comparison. None of the text totals enter the mechanical solvers. The accompanying correction records the withdrawal of the earlier heat-sink interpretation.
 
-This draft was prepared for Matt Gibson's review with OpenAI Codex assistance in analysis, programming, numerical checks, figure preparation and writing. The independent implementations check consistency of the calculations. External replication, author approval and peer review are pending.
+OpenAI Codex assisted with analysis, programming, numerical checks, figures and writing. Independent implementations check the calculations within the model. This preprint has not undergone peer review or external replication.
+
+© 2026 Matthew Scott Gibson. The paper, figures and original data are available under #link("https://creativecommons.org/licenses/by/4.0/")[CC BY 4.0]. The code uses the #link("https://www.apache.org/licenses/LICENSE-2.0")[Apache License 2.0]. Third-party material retains its original terms.
 
 #sub[References]
 #let ref(n, t) = block(above:8pt,below:8pt)[#set par(leading:3pt,justify:false)
