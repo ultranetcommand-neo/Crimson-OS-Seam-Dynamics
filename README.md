@@ -2,25 +2,47 @@
 
 **Crimson OS · [Matthew Scott Gibson](https://orcid.org/0009-0001-4167-201X) · Preprint and research software v1.0.0 · 16 December 2026**
 
-[Zenodo DOI 10.5281/zenodo.25296364](https://doi.org/10.5281/zenodo.25296364) · [Read the paper](manuscript/Seam_Power_and_Parity.pdf) · [Edit the manuscript](manuscript/paper.typ) · [Inspect the Logos comparison](context/LOGOS.md) · [Read the correction](context/REPORT_corrected.md)
+[Paper (PDF)](manuscript/Seam_Power_and_Parity.pdf) · [Correction to the earlier audit](context/REPORT_corrected.md) · [Zenodo](https://doi.org/10.5281/zenodo.25296364) · [Run the tests](#check-the-saved-results) · [Evidence by question](#find-the-evidence)
 
-At a particular frequency two strands of a driven cylinder appear to lose almost five times as much energy per strand as their neighbors. Where is that energy coming from?
+## Does the peak follow the seam or the force that shakes the cylinder?
 
-![Moving the discontinuity while holding all springs fixed](manuscript/figures/peak.svg)
+In this standalone simulation, springs join 13 strands into a cylinder. The seam connects each row on strand 12 to a row three places higher on strand 0 wherever both rows exist. Shaking every strand at row 30 creates a mismatch at that seam. What happens if the seam stays put and the mismatch moves?
 
-The drive supplies the two strands with 0.0361413 units of mean power. They dissipate 0.0176065 and **export 0.0185348**. Moving the discontinuity moves the maximum in 195 of 195 full-strength tests at that frequency. A separate point-source experiment measures power crossing the closing springs directly. In a third calculation, an odd shift of alternating axial bonds leaves an exact signature in an entry of the cubed stiffness matrix.
+The two panels use the same 60-row cylinder, with axial stiffness 1, lateral stiffness 0.25, damping 0.03 and angular frequency **ω = 2.238242** in model units. In panel B, the drive on strands 0 through 6 moves to row 33. All springs stay fixed.
 
-## Reproduce
+![Panel A shows the highest damping losses at the seam on strands 12 and 0. Panel B shows the peak moving to strands 6 and 7 when the drive changes.](manuscript/figures/peak.svg)
 
-Use Python 3.12 in a virtual environment. Commands run from the top of the checkout. On Windows the virtual environment's executable is `.venv\Scripts\python.exe`. On macOS and Linux use `.venv/bin/python`. After activating the environment run
+**[Correction](context/REPORT_corrected.md)** — I withdrew the claim that the seam acts as an intrinsic heat sink. The peak followed the mismatch in [all 195 full-strength comparisons](results/independent.csv) at this frequency across 13 positions, five lengths and three damping values.
+
+The chart shows each strand’s share of the total loss. The table compares the average loss per strand in each pair with the average on the other eleven strands.
+
+| Drive | Seam pair 12–0 | Pair 6–7 |
+|---|---:|---:|
+| A · Row 30 on every strand | **4.698595×** | 0.502277× |
+| B · Row 33 on strands 0–6, row 30 elsewhere | 0.502276× | **4.698625×** |
+
+[Check the numbers](results/drive_highlights.csv) in the `open_trim_full` rows. In panel A the drive supplies the seam pair with 0.0361413 units of mean power. Damping removes 0.0176065. The pair **exports 0.0185348** to adjacent strands.
+
+The [paper](manuscript/Seam_Power_and_Parity.pdf) also measures power crossing the closing springs under a point drive and derives a local signature of odd shifts when axial spring strengths alternate. The [Logos comparison](context/LOGOS.md) is a separate text appendix.
+
+## Check the saved results
+
+Use Python 3.12 in an activated virtual environment at the repository root. On Windows the interpreter is `.venv\Scripts\python.exe`. On macOS and Linux use `.venv/bin/python`. This study runs independently of Crimson OS.
 
 ```sh
 python -m pip install -r requirements.txt
 python -B -m unittest discover -s tests
-python reproduce.py
 ```
 
-The first command installs pinned versions. The tests take the tables in this checkout as inputs. The last command regenerates the model calculations, secondary sensitivity analysis, figures, tests and PDF. It uses the two saved Xue contact tables. The calculation makes no network requests. Do not use optimized Python mode because the scripts include numerical assertions. Set up a clean worktree if you want to preserve the original results unmodified.
+Expect **25 tests** and `OK`. These checks use the saved tables and run small independent calculations without rewriting the results.
+
+## Regenerate the study
+
+Use a clean copy. This command rewrites numerical outputs, plots and the [paper](manuscript/paper.typ), and runs the tests. It reads the two saved Xue contact tables and makes no network requests. Keep Python assertions enabled.
+
+```sh
+python reproduce.py
+```
 
 | Command | Use |
 |---|---|
@@ -29,7 +51,7 @@ The first command installs pinned versions. The tests take the tables in this ch
 | `python reproduce.py --archive /path/to/long_mt_simulation.zip` | Recompute both contact tables from the original archive first, including first-frame finite differences |
 | `python src/text_check.py` then `python src/relations.py` | Recompute the text appendix using only the Python standard library |
 
-For the third command download [long_mt_simulation.zip](https://zenodo.org/records/16995325/files/long_mt_simulation.zip) from [Weizhi Xue's public archive](https://doi.org/10.5281/zenodo.16995325). Keep the ZIP intact. The script checks SHA-256 before reading the archive. No molecular simulation engine is required. The source archive is about 162 MB and is excluded from this repository.
+For the optional archive rebuild, download [long_mt_simulation.zip](https://zenodo.org/records/16995325/files/long_mt_simulation.zip) from [Weizhi Xue's public archive](https://doi.org/10.5281/zenodo.16995325). Keep the ZIP intact. The script checks SHA-256 before reading the archive. No molecular simulation engine is required. The source archive is about 162 MB and is excluded from this repository.
 
 ```text
 1bced539b7cc5720c757c0caaabf605af73e921142523aae24a9e5e3c7418683  long_mt_simulation.zip
@@ -73,3 +95,8 @@ OpenAI Codex assisted with the analysis, implementation, figures and writing. Th
 **Licenses**  The [Apache License 2.0](LICENSE) covers original code. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the paper, figures, original data and written documentation. See [third-party attribution and file scope](NOTICE.md) and [release notes](CHANGELOG.md).
 
 The coefficients and derived contact tables credit Weizhi Xue, [Microtubule CGMD v1.0](https://doi.org/10.5281/zenodo.16995325), 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include parsing pair parameters, projection of contact curvatures and aggregation by layer, interface and trajectory frame. The original author did not supply the scalar multipliers or endorse their use here. See the paper for the associated publication and the other sources. The Greek and Hebrew inputs and spelling rules are credited in [the appendix notes](context/LOGOS.md).
+
+
+## More projects
+
+[Matt Gibson’s project directory](https://github.com/ultranetcommand-neo) · [Another test of how a physical model responds to forcing](https://github.com/ultranetcommand-neo/Weather_Cognition_Phase_Lock) · [The Logos Invariant](https://github.com/ultranetcommand-neo/logos-invariant)
